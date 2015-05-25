@@ -7,3 +7,5 @@
 * Banners para repositório
     * banner-1544x500.jpg
     * banner-772x250.jpg
+    * icon-128x128.png
+    * icon-256x256.png
